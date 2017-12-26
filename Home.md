@@ -8,6 +8,8 @@ Altairis Tag Helpers is a collection of Razor tag helpers for ASP.NET Core MVC o
 * [TrimLengthTagHelper](TrimLengthTagHelper) - shorten long text.
 * [VisibleTagHelper](VisibleTagHelper) - conditionally display content.
 
+You may see these helpers in action in the [sample application](https://github.com/ridercz/Altairis.TagHelpers/blob/master/Altairis.TagHelpers.DemoApp/Pages/Index.cshtml).
+
 ## Installation
 
 The library is distributed as NuGet package `Altairis.TagHelpers`. You may install it using the following command from Package Manager Console:
