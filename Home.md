@@ -11,6 +11,9 @@ Altairis Tag Helpers is a collection of Razor tag helpers for ASP.NET Core MVC o
 ## Installation
 
 The library is distributed as NuGet package `Altairis.TagHelpers`. You may install it using the following command from Package Manager Console:
-```
-Install-Package Altairis.TagHelpers
-```
+
+    Install-Package Altairis.TagHelpers
+
+Then register the tag helpers by adding the following line to `_ViewImports.cshtml` file:
+
+    @addTagHelper *, Altairis.TagHelpers
