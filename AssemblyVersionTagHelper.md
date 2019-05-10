@@ -21,7 +21,7 @@ This tag helper will display version of entry assembly in various format.
 
 This mode expect that the version denotes date and time of build. For example version `2019.05.10.1234` means _May 10, 2019 12:34_. If the value cannot be converted to valid `DateTime`, the value is displayed in default (`Revision`) format.
 
-To automatically generate this versionin in .NET Core project, you may specify the following versioning in your `.csproj` file:
+To automatically generate this versioning in .NET Core project, you may specify the following versioning in your `.csproj` file:
 
 ```xml
 <Version>$([System.DateTime]::UtcNow.ToString('yyyy.MM.dd.HHmm'))</Version>
