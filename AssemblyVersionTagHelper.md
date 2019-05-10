@@ -28,3 +28,7 @@ To automatically generate this versioning in .NET Core project, you may specify 
 <AssemblyVersion>$([System.DateTime]::UtcNow.ToString('yyyy.MM.dd.HHmm'))</AssemblyVersion>
 <FileVersion>$([System.DateTime]::UtcNow.ToString('yyyy.MM.dd.HHmm'))</FileVersion>
 ```
+
+## Acknowledgements
+
+This tag helper is inspired by [Assembly version tag helper for ASP.NET Core ](https://gunnarpeipman.com/aspnet/assembly-version-tag-helper/) from [Gunnar Peipman](https://twitter.com/gpeipman).
