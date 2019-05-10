@@ -1,0 +1,28 @@
+This tag helper will display version of entry assembly in various format.
+
+## Syntax
+
+```html
+<assembly-version display="Revision" />>
+<assembly-version display="BuildTime" time-kind="Local" time-format="yyyy-MM-dd HH:mm" />
+```
+
+## Attributes
+
+* **display** - format of displayed values. May be:
+  * `Major`, `Minor`, `Build`, `Revision` - displays version with precision to specified component. 
+  * `BuildTime` - tries to decode version as a point in time.
+* **time-kind** - kind of the time value, may be `Utc` (default), `Local` or `Unspecified`.
+* **time-format** - may be any [standard](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings) or [custom](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) date and time format string.
+
+## Remarks for BuildTime display mode
+
+This mode expect that the version denotes date and time of build. For example version `2019.05.10.1234` means _May 10, 2019 12:34_.
+
+To automatically generate this versionin in .NET Core project, you may specify the following versioning in your `.csproj` file:
+
+```xml
+<Version>$([System.DateTime]::UtcNow.ToString('yyyy.MM.dd.HHmm'))</Version>
+<AssemblyVersion>$([System.DateTime]::UtcNow.ToString('yyyy.MM.dd.HHmm'))</AssemblyVersion>
+<FileVersion>$([System.DateTime]::UtcNow.ToString('yyyy.MM.dd.HHmm'))</FileVersion>
+```
