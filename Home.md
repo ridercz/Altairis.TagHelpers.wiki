@@ -7,7 +7,7 @@ Altairis Tag Helpers is a collection of Razor tag helpers for ASP.NET Core MVC o
 * [TimeTagHelper](TimeTagHelper) - smart time formatting.
 * [TrimLengthTagHelper](TrimLengthTagHelper) - shorten long text.
 * [VisibleTagHelper](VisibleTagHelper) - conditionally display content.
-* <sup>v1.2</sup> [ConfirmTagHelper](ConfirmTagHelper) - confirm click on llink or button.
+* <sup>v1.2</sup> [ConfirmTagHelper](ConfirmTagHelper) - confirm click on link or button.
 * <sup>v1.3</sup> [CheckboxListTagHelper](CheckboxListTagHelper) - select values using list of checkboxes or radio buttons.
 * <sup>v1.4</sup> [AssemblyVersionTagHelper](AssemblyVersionTagHelper) - display entry assembly version.
 
