@@ -10,6 +10,7 @@ Altairis Tag Helpers is a collection of Razor tag helpers for ASP.NET Core MVC o
 * <sup>v1.2</sup> [ConfirmTagHelper](ConfirmTagHelper) - confirm click on llink or button.
 * <sup>v1.3</sup> [CheckboxListTagHelper](CheckboxListTagHelper) - select values using list of checkboxes or radio buttons.
 * <sup>v1.4</sup> [AssemblyVersionTagHelper](AssemblyVersionTagHelper) - display entry assembly version.
+* <sup>v1.5</sup> [AmbientAnchorTagHelper](AmbientAnchorTagHelper) - anchor tag helper with support for ambient route values.
 
 You may see these helpers in action in the [sample application](https://github.com/ridercz/Altairis.TagHelpers/blob/master/Altairis.TagHelpers.DemoApp/Pages/Index.cshtml).
 
