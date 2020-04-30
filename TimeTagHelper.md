@@ -2,7 +2,16 @@ This tag helper extends the `<time>` element to display date/time values in form
 
 ## Syntax
 
-    <time value="@Model.SomeDateTimeProperty"></time>
+    <time value="@Model.SomeDateTimeProperty" null-text="Never"></time>
+
+## Attributes
+
+* **value** - the `DateTime` value to be displayed.
+* Formatting attributes that take precedence over the configuration or default values:
+  * **tooltip-format** - format string for the `title` (tooltip)
+  * **general-format** - general format string
+  * **today-format**, **yesterday-format**, **tomorrow-format** - format strings for special cases
+  * **null-text** - text show when `value` is `null`.
 
 ## Notes
 
