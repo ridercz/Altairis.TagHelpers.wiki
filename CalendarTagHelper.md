@@ -41,6 +41,8 @@ The calendar can display events that can be full day or not, can span multiple d
 
 The tag helper outputs appearance-neutral semantic HTML. CSS is used to control appearance.
 
+![](CalendarTagHelper.png)
+
 The calendar does NOT render a table and although table appearance can be achieved using flexbox and is in the [sample style](https://github.com/ridercz/Altairis.TagHelpers/tree/master/Altairis.TagHelpers.DemoApp/wwwroot/Styles), it's not the only way. For example, for small screens some kind of list display may make more sense.
 
 ## Calendar HTML 
