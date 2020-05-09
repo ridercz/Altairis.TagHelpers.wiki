@@ -37,3 +37,7 @@ This tag helper can be localized and configured by injecting `IOptions<TimeTagHe
         options.GeneralDateFormatter = value => $"{value:d}, {value:t}";
         options.TooltipDateFormatter = value => $"{value:D}, {value:T}";
     });
+
+## Using date provider
+
+Since version 1.7, the tag helper is compatible with `IDateProvider` from [Altairis.Services.DateProvider](https://github.com/ridercz/Altairis.Services.DateProvider) library. If the `IDateProvider` is injected to IoC/DI, this tag helper will use it.
