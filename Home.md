@@ -12,6 +12,7 @@ Altairis Tag Helpers is a collection of Razor tag helpers for ASP.NET Core MVC o
 * <sup>v1.4</sup> [AssemblyVersionTagHelper](AssemblyVersionTagHelper) - display entry assembly version.
 * <sup>v1.5</sup> [AmbientAnchorTagHelper](AmbientAnchorTagHelper) - anchor tag helper with support for ambient route values.
 * <sup>v1.7</sup> [CalendarTagHelper](CalendarTagHelper) - render a calendar with events.
+* <sup>v1.8</sup> [DatalistTagHelper](DatalistTagHelper) - adds a `datalist` element with autocomplete items to `input`.
 
 You may see these helpers in action in the [sample application](https://github.com/ridercz/Altairis.TagHelpers/blob/master/Altairis.TagHelpers.DemoApp/Pages/Index.cshtml).
 
