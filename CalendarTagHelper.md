@@ -28,6 +28,7 @@ This tag helper creates a `calendar` element which will render a calendar with e
 
 The calendar can display events that can be full day or not, can span multiple days etc. The event details are held in the `CalendarEvent` class, which has the following properties:
 
+* `Id` (optional) - when present, will be propagated as `id` attribute of the event `li` element.
 * `IsFullDay` - a `bool` value specifying of the event is a full day event. In such case the time part of dates is ignored.
 * `DateBegin` - date (and optionally time) of beginning.
 * `DateEnd` (optional) - date (and optionally time) of end. If not specified, full day event is supposed to last  one day and non-FDE does not have any end displayed.
