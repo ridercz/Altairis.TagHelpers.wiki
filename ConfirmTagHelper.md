@@ -10,4 +10,4 @@ This tag helper will ask user to commit their action using the JavaScript `windo
 
 ## Notes
 
-Applies to the following HTML elements: `a`, `button`, `input[type=submit]` and `input[type=button]`.
+Applies to the following HTML elements: `a`, `button`, `input[type=submit]`, `input[type=button]` and `input[type=reset]`.
