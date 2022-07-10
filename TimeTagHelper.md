@@ -32,7 +32,7 @@ This tag helper can be localized and configured by injecting `IOptions<TimeTagHe
 
 ```cs
 // Czech formatting
-services.Configure<Altairis.TagHelpers.TimeTagHelperOptions>(options => {
+builder.Services.Configure<Altairis.TagHelpers.TimeTagHelperOptions>(options => {
     options.NullDateFormatter = () => "nikdy";
     options.TodayDateFormatter = value => $"dnes, {value:t}";
     options.YesterdayDateFormatter = value => $"včera, {value:t}";
