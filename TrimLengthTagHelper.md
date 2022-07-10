@@ -2,7 +2,9 @@ This tag helper will limit the length of content of any element to given number 
 
 ## Syntax
 
-    <div trim-length="10">This tewt will be shortened to 10 characters with ellipsis (&hellip;) at the end.</div>
+```html
+<div trim-length="10">This tewt will be shortened to 10 characters with ellipsis (&hellip;) at the end.</div>
+```
 
 ## Attributes
 

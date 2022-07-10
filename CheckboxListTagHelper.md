@@ -2,10 +2,12 @@ This tag helper will create list of checkboxes or radiobuttons to select values.
 
 ## Syntax
 
-    <checkbox-list 
-        asp-for="Input.CheckboxSelectedValues" 
-        asp-items="Model.CheckboxListItems" 
-        class="checkboxlist" />
+```html
+<checkbox-list 
+    asp-for="Input.CheckboxSelectedValues" 
+    asp-items="Model.CheckboxListItems" 
+    class="checkboxlist" />
+```
 
 ## Attributes
 
@@ -18,9 +20,10 @@ This tag helper will create list of checkboxes or radiobuttons to select values.
 
 The control renders as standard unordered list (`ul` and `li`). It's up to developer to style it properly, ie.:
 
-    ul.checkboxlist {
-        margin: 0;
-        padding: 0;
-        list-style-type: none;
-    }
-
+```css
+ul.checkboxlist {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+```

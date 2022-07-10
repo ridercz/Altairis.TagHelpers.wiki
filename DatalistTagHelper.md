@@ -2,7 +2,9 @@ The HTML5 `datalist` element allows to [specify autocomplete items](https://deve
 
 ## Syntax
 
-    <input asp-for="PropertyName" items="Model.PropertyValues" />
+```html
+<input asp-for="PropertyName" items="Model.PropertyValues" />
+```
 
 ## Attributes
 

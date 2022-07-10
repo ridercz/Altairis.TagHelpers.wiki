@@ -2,14 +2,16 @@ This tag helper creates a `calendar` element which will render a calendar with e
 
 ## Syntax
 
-    <calendar class="calendar"
-              date-begin="new DateTime(2020, 4, 1)"
-              date-end="new DateTime(2020, 4, 30)"
-              day-name-style="Full"
-              events="this.Model.Events"
-              general-date-format="d."
-              new-month-date-format="d. MMMM"
-              selected-days="this.Model.SelectedDays"></calendar>
+```html
+<calendar class="calendar"
+            date-begin="new DateTime(2020, 4, 1)"
+            date-end="new DateTime(2020, 4, 30)"
+            day-name-style="Full"
+            events="this.Model.Events"
+            general-date-format="d."
+            new-month-date-format="d. MMMM"
+            selected-days="this.Model.SelectedDays"></calendar>
+```
 
 ## Attributes
 

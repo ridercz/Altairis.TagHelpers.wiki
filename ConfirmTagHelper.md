@@ -2,7 +2,9 @@ This tag helper will ask user to commit their action using the JavaScript `windo
 
 ## Syntax
 
-    <a href="/logout" confirm-message="Do you really want to logout?">Logout</a>
+```html
+<a href="/logout" confirm-message="Do you really want to logout?">Logout</a>
+```
 
 ## Attributes
 

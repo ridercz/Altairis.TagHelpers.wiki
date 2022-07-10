@@ -2,7 +2,9 @@ This tag helper extends the `<time>` element to display date/time values in form
 
 ## Syntax
 
+```html
     <time value="@Model.SomeDateTimeProperty" null-text="Never"></time>
+```
 
 ## Attributes
 
@@ -28,15 +30,17 @@ This tag helper extends the `<time>` element to display date/time values in form
 
 This tag helper can be localized and configured by injecting `IOptions<TimeTagHelperOptions>` using IoC/DI:
 
-    // Czech formatting
-    services.Configure<Altairis.TagHelpers.TimeTagHelperOptions>(options => {
-        options.NullDateFormatter = () => "nikdy";
-        options.TodayDateFormatter = value => $"dnes, {value:t}";
-        options.YesterdayDateFormatter = value => $"včera, {value:t}";
-        options.TomorrowDateFormatter = value => $"zítra, {value:t}";
-        options.GeneralDateFormatter = value => $"{value:d}, {value:t}";
-        options.TooltipDateFormatter = value => $"{value:D}, {value:T}";
-    });
+```cs
+// Czech formatting
+services.Configure<Altairis.TagHelpers.TimeTagHelperOptions>(options => {
+    options.NullDateFormatter = () => "nikdy";
+    options.TodayDateFormatter = value => $"dnes, {value:t}";
+    options.YesterdayDateFormatter = value => $"včera, {value:t}";
+    options.TomorrowDateFormatter = value => $"zítra, {value:t}";
+    options.GeneralDateFormatter = value => $"{value:d}, {value:t}";
+    options.TooltipDateFormatter = value => $"{value:D}, {value:T}";
+});
+```
 
 ## Using date provider
 
