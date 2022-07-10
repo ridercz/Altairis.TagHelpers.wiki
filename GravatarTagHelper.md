@@ -4,7 +4,9 @@ This helper displays the [Gravatar](https://www.gravatar.com/) icon.
 
 Use the `gravatar` element. There is single required parameter, `email`.
 
-    <gravatar email="someone@example.com" />
+```html
+<gravatar email="someone@example.com" />
+```
 
 ### Attributes
 
@@ -32,3 +34,16 @@ If left blank, the default image (Gravatar logo) is returned. Custom URL can be 
 * `Retro` - awesome generated, 8-bit arcade-style pixelated faces.
 * `RoboHash` - a generated robot with different colors, faces, etc.
 * `Wavatar` - generated faces with differing features and backgrounds.
+
+## Configuration
+
+Since version 1.11 can this tag helper be configured by injecting `IOptions<GravatarOptions>` using IoC/DI:
+
+```cs
+builder.Services.Configure<Altairis.TagHelpers.GravatarOptions>(options => {
+    options.Size = 64;
+    options.DefaultImage = GravatarDefaultImage.IdentIcon;
+    options.Rating = GravatarRating.X;
+    options.ForceDefault = false;
+});
+```
