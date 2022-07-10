@@ -2,17 +2,20 @@ Altairis Tag Helpers is a collection of Razor tag helpers for ASP.NET Core MVC o
 
 ## Included Tag Helpers
 
-* [GravatarTagHelper](GravatarTagHelper) - display [Gravatar](https://www.gravatar.com/) icon.
-* [RolesTagHelper](RolesTagHelper) - conditionally display content based on user roles.
-* [TimeTagHelper](TimeTagHelper) - smart time formatting.
-* [TrimLengthTagHelper](TrimLengthTagHelper) - shorten long text.
-* [VisibleTagHelper](VisibleTagHelper) - conditionally display content.
-* <sup>v1.2</sup> [ConfirmTagHelper](ConfirmTagHelper) - confirm click on link or button.
-* <sup>v1.3</sup> [CheckboxListTagHelper](CheckboxListTagHelper) - select values using list of checkboxes or radio buttons.
-* <sup>v1.4</sup> [AssemblyVersionTagHelper](AssemblyVersionTagHelper) - display entry assembly version.
-* <sup>v1.5</sup> [AmbientAnchorTagHelper](AmbientAnchorTagHelper) - anchor tag helper with support for ambient route values.
-* <sup>v1.7</sup> [CalendarTagHelper](CalendarTagHelper) - render a calendar with events.
-* <sup>v1.8</sup> [DatalistTagHelper](DatalistTagHelper) - adds a `datalist` element with autocomplete items to `input`.
+Name | Since version | Description
+---- | ------------: | -----------
+[AmbientAnchorTagHelper](AmbientAnchorTagHelper) | 1.5 | Anchor tag helper with support for ambient route values.
+[AssemblyVersionTagHelper](AssemblyVersionTagHelper) | 1.4 | Display entry assembly version.
+[CalendarTagHelper](CalendarTagHelper) | 1.7 | Render a calendar with events.
+[CheckboxListTagHelper](CheckboxListTagHelper) | 1.3 | Select values using list of checkboxes or radio buttons.
+[ConfirmTagHelper](ConfirmTagHelper) | 1.2 | Confirm click on link or button.
+[DatalistTagHelper](DatalistTagHelper) | 1.8 | Add a `datalist` element with autocomplete items to `input`.
+[EditorTagHelper](EditorTagHelper) | 1.12 | Tag helper version of `@Html.EditorFor`.
+[GravatarTagHelper](GravatarTagHelper) | 1.0 | Display [Gravatar](https://www.gravatar.com/) icon.
+[RolesTagHelper](RolesTagHelper) | 1.0 | Conditionally display content based on user roles.
+[TimeTagHelper](TimeTagHelper) | 1.0 | Smart time formatting.
+[TrimLengthTagHelper](TrimLengthTagHelper) | 1.0 | Shorten long text.
+[VisibleTagHelper](VisibleTagHelper) | 1.0 | Conditionally display content.
 
 You may see these helpers in action in the [sample application](https://github.com/ridercz/Altairis.TagHelpers/blob/master/Altairis.TagHelpers.DemoApp/Pages/Index.cshtml).
 
