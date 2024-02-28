@@ -8,6 +8,7 @@ Name | Since version | Description
 [AssemblyVersionTagHelper](AssemblyVersionTagHelper) | 1.4 | Display entry assembly version.
 [CalendarTagHelper](CalendarTagHelper) | 1.7 | Render a calendar with events.
 [CheckboxListTagHelper](CheckboxListTagHelper) | 1.3 | Select values using list of checkboxes or radio buttons.
+[ConditionalAttributeTagHelper](ConditionalAttributeTagHelper) | 1.15 | Conditionally adds an attribute.
 [ConfirmTagHelper](ConfirmTagHelper) | 1.2 | Confirm click on link or button.
 [DatalistTagHelper](DatalistTagHelper) | 1.8 | Add a `datalist` element with autocomplete items to `input`.
 [EditorTagHelper](EditorTagHelper) | 1.12 | Tag helper version of `@Html.EditorFor`.
