@@ -11,6 +11,7 @@ Name | Since version | Description
 [ConditionalAttributeTagHelper](ConditionalAttributeTagHelper) | 1.15 | Conditionally adds an attribute.
 [ConfirmTagHelper](ConfirmTagHelper) | 1.2 | Confirm click on link or button.
 [DatalistTagHelper](DatalistTagHelper) | 1.8 | Add a `datalist` element with autocomplete items to `input`.
+[DicebearAvatarTagHelper](DicebearAvatarTagHelper) | 1.12 | Display [DiceBear](https://www.dicebear.com/) avatar.
 [EditorTagHelper](EditorTagHelper) | 1.12 | Tag helper version of `@Html.EditorFor`.
 [GravatarTagHelper](GravatarTagHelper) | 1.0 | Display [Gravatar](https://www.gravatar.com/) icon.
 [RolesTagHelper](RolesTagHelper) | 1.0 | Conditionally display content based on user roles.
