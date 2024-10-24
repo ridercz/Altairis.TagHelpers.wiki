@@ -11,7 +11,7 @@ Use the `dicebear` element. There is single required parameter, `email`.
 ### Attributes
 
 * **seed** _(required)_ - the data/seed to used to generate the image.
-* **hash-seed** - if set to `true`, value of seed is hashed using SHA256 and Base16-encoded before being used.
+* **hash-seed** - if set to `true` (default), value of seed is hashed using SHA256 and Base16-encoded before being used. If set to `false`, the seed value is passed as is.
 * **api-endpoint-base** - base URL for API endpoint, defaults to `https://api.dicebear.com/9.x/`.
 * **sprites** _(required)_ - any of supported [icon styles](https://www.dicebear.com/styles/).
 * **flip** - if set to `true`, the image is mirrored.
