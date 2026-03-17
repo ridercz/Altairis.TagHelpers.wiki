@@ -136,6 +136,6 @@ If the event is non-FDE, it may contain a combination of the following elements:
 * `span.middle` (with empty contents) if it does not begin nor end on that day.
 * Either `a` or `span`, depending on if the `CalendarEvent.href` property contains value or not
 
-## Using date provider
+## Using time provider
 
-The tag helper is compatible with `IDateProvider` from [Altairis.Services.DateProvider](https://github.com/ridercz/Altairis.Services.DateProvider) library. If the `IDateProvider` is injected to IoC/DI, this tag helper will use it.
+The tag helper is compatible with `TimeProvider` to provide current time. If not injected, `TimeProvider.System` is used.
